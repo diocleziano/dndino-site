@@ -1,5 +1,7 @@
 # Scheda personaggio
 
+![Scheda completa di Aster Emberveil su iPad](../images/hero/it-sheet.webp){ .img-hero }
+
 La scheda personaggio è il centro di DnDino Hero.
 
 È organizzata in sezioni, così puoi lavorare su una parte specifica senza dover scorrere sempre tutta la scheda.
@@ -14,7 +16,7 @@ Le sezioni principali sono:
 - **Abilità e Tiri salvezza**
 - **Specie e Background**
 - **Classe**
-- **Incantesimi**
+- **Incantesimi e poteri**
 - **Attacchi**
 - **Talenti**
 - **Equipaggiamento**
@@ -22,6 +24,10 @@ Le sezioni principali sono:
 - **Note**
 - **Combattimento**
 - **Messaggio privato al DM**, quando il personaggio è collegato a DnDino
+
+## Creazione guidata
+
+Scegli **Crea personaggio** per procedere per passaggi. Puoi riprendere una bozza salvata e modificare la specie o il background selezionato dalla schermata **Identità**. Nel passaggio degli incantesimi controlla i contatori per classe mentre associ trucchetti e incantesimi.
 
 ## Identità
 
@@ -45,6 +51,22 @@ La classe e la progressione dei livelli vengono gestite dal percorso classi, cos
 
 Il nome del giocatore viene usato anche nel collegamento con DnDino, così il master può capire meglio quale dispositivo e quale giocatore si sono collegati.
 
+Da **Identità → Modifica avatar** personalizzi la figura usata nelle scene della scheda. Scorri sulla testa per cambiare la specie dell’avatar e al centro per cambiare abito. Gli abiti includono armatura, abito da avventura e veste da incantatore. Le varianti comprendono anche il dragonide.
+
+![Pagina Identità con Modifica avatar](../images/hero/it-identity.webp){ .img-shot loading=lazy }
+
+## Specie e Background
+
+**Specie e Background** mostra i tratti e il talento di origine. I talenti assegnati dal background si riconoscono dall’etichetta **Da background** e si gestiscono attraverso il background.
+
+![Sezione Specie e Background del personaggio](../images/hero/it-species.webp){ .img-shot loading=lazy }
+
+## Classe
+
+![Progressione del mago nella sezione Classe](../images/hero/it-class.webp){ .img-shot loading=lazy }
+
+In **Classe** trovi la progressione e le risorse di classe.
+
 ## Caratteristiche
 
 La sezione **Caratteristiche** raccoglie i valori meccanici più usati:
@@ -62,6 +84,14 @@ La sezione **Caratteristiche** raccoglie i valori meccanici più usati:
 I bonus sono costruiti in modo modulare. Quando serve puoi aggiungere bonus fissi, caratteristiche, competenza o progressioni di classe.
 
 Nella scheda compatta le caratteristiche sono raccolte in un blocco molto denso, affiancato da punti ferita, dadi vita, classe armatura, iniziativa e ispirazione eroica quando lo spazio lo consente.
+
+![Riquadri delle caratteristiche](../images/hero/it-abilities.webp){ .img-shot loading=lazy }
+
+## Abilità e Tiri salvezza
+
+La pagina **Abilità e Tiri salvezza** permette di consultare competenze e modificatori. I riquadri della scheda e le illustrazioni delle sezioni seguono il tema scelto.
+
+![Sezione Abilità e Tiri salvezza](../images/hero/it-skills.webp){ .img-shot loading=lazy }
 
 ## Punti ferita
 
@@ -122,37 +152,27 @@ La sezione **Combattimento** mostra le informazioni più utili durante lo scontr
 
 ## Attacchi
 
-La sezione **Attacchi** permette di creare attacchi con armi.
-
-Ogni attacco può includere:
-
-- nome e icona
-- icona personalizzata importata da immagine
-- proprietà dell'arma
-- padronanza e descrizione della padronanza
-- competenza
-- caratteristica usata per il tiro per colpire
-- bonus fissi, di caratteristica, di competenza o da progressione
-- danno principale
-- danni aggiuntivi
-- tipo di danno
-
-Le progressioni di classe di tipo dado o bonus possono essere usate nei danni o nei bonus quando servono, per esempio per rappresentare attacchi furtivi o privilegi simili.
+Per creare un attacco da un’arma, leggere proprietà e padronanza, o consultare gli effetti e i danni aggiuntivi di un’arma magica, usa la [guida agli attacchi](table-play.md#attacchi).
 
 ## Equipaggiamento
 
-L'equipaggiamento comprende monete, armi, armature, strumenti e oggetti.
+![Equipaggiamento indossato con la figura del dragonide](../images/hero/it-equipment.webp){ .img-shot loading=lazy }
 
-Le liste sono compatte e organizzate per categoria. Ogni record può avere quantità, costo, peso, descrizione e campi specifici della categoria.
+Usa **Indossato**, **Zaino** e **Borsello** per passare tra gli oggetti assegnati, gli altri oggetti e le monete. In **Indossato**, tocca uno slot dell’avatar o passa a **Armi**, **Scudo** o **Focus**. Il pannello mostra gli oggetti del gruppo, il loro stato di sintonia e i dettagli espandibili. Tocca il nome di un effetto per leggerlo senza allungare il riquadro.
 
-DnDino Hero gestisce anche la **sintonia**:
+Dal **+** di **Armi** o **Armature** puoi aggiungere gli oggetti magici classificati per quella categoria. I selettori **Strumenti** e **Oggetti** offrono tutti gli oggetti magici. L’oggetto viene inserito nella categoria da cui hai aperto il selettore.
 
-- puoi impostare il limite massimo di oggetti in sintonia
-- un oggetto può richiedere sintonia
-- solo gli oggetti che richiedono sintonia mostrano il comando di sintonia
-- quando il limite è raggiunto non puoi attivare altre sintonie
+In **Cariche degli oggetti** vedi dove si trova ogni oggetto (slot equipaggiato o zaino), il contatore delle cariche e le regole di recupero. Usa **−** e **+** per correggere il valore e la freccia circolare per il ripristino quando disponibile. La dicitura **All’alba** descrive il momento previsto dalle regole. Gli usi legati a effetti indipendenti hanno un proprio contatore.
+
+Gli oggetti che richiedono sintonia mostrano il relativo comando e il riepilogo indica quante sintonie hai usato. Vedi [il lancio tramite un oggetto](table-play.md#lanciare-tramite-un-oggetto) per gli incantesimi collegati.
+
+## Talenti
+
+![Talenti del personaggio con indicazione della provenienza](../images/hero/it-feats.webp){ .img-shot loading=lazy }
 
 ## Note
+
+![Pagina Note con il taccuino del personaggio](../images/hero/it-notes.webp){ .img-shot loading=lazy }
 
 Le note possono avere titolo, categoria e testo.
 

@@ -24,56 +24,44 @@ The **Combat** section collects the information you usually need most:
 
 ## Attacks
 
-Attacks are currently designed for weapons.
+![Attack view with character artwork and weapon cards](../images/hero/en-attacks.webp){ .img-shot loading=lazy }
 
-Each attack can have:
+Choose **Add Attack** to create a card or start from a weapon. Tap **+** to add a weapon in the picker, or expand its description to read the full text. Properties, mastery, effects, and linked spells are grouped into buttons that open their details.
 
-- name
-- icon
-- properties
-- mastery
-- proficiency
-- ability used for the attack roll
-- attack roll bonuses
-- main damage
-- additional damage
-- damage bonuses
-- class progressions used in damage or bonuses
+Each attack card shows its attack roll, base damage, and any additional damage. Tap a property, active mastery, or named effect to read more. A magic weapon can have several separate effects, such as the bonus-action attack granted by a **Scimitar of Speed**. **Edit** is at the top of the card. On iPad, swipe horizontally through the cards below the illustration.
 
-The view shows the total attack bonus and a summary of its modifiers.
+## Spells and Powers { #spells }
 
-If the weapon has active mastery, the sheet shows it compactly. The full description can be opened without filling the attack card.
+![Spells and Powers view with caster artwork and the level-three list](../images/hero/en-spells.webp){ .img-shot loading=lazy }
 
-## Spells
+Tap a level on the caster illustration to open its spell list. Tap elsewhere in the scene to close the list. The numbered control changes the magical trail animation and remembers your choice.
 
-Character spells are grouped by level.
+- **Prepared** shows spells ready to cast. **All** includes the other spells associated with the character.
+- The summary shows your prepared spell count and the class limit. Cantrips have a separate count and limit per class. Once you reach it, remove a cantrip before adding another.
+- Open **At higher levels** when present to see changes to damage, targets, duration, or other effects. For cantrips, this text describes scaling with character level.
+- Expand the **Magic implement** card to read focus details. If it has charges, you can see the effect, recovery rule, and counter.
 
-Cantrips are always available. Other spells can be marked as:
+## Spell Slots and Casting { #spell-slots }
 
-- **Prepared**
-- **Not Prepared**
+Tap **Use** to spend a slot at the spell’s base level. The arrow beside it shows available higher-level slots, including for spells that gain no additional effect. **Undo** briefly replaces the button and allows you to recover the slot within five seconds.
 
-The main sheet and combat section show only prepared spells.
+The list shows **Available slots** and provides manual adjustments. Slot pools follow the character’s sources of magic. Set up **Additional Slots** separately. A long rest restores slots according to the rules for their source.
 
-## Spell Slots
+### Casting from an Item
 
-Spell slots are separated by class or subclass when multiple sources provide magic.
+The item menu shows the source, the available uses, and the cost. Casting updates the same counter you see in **Equipment**, including counters tied to a specific effect. If you have also prepared the spell yourself, you can choose a personal slot or the item. **Undo** also restores charges or uses spent through an item.
 
-For each source, the sheet shows:
+Examples from the SRD catalog:
 
-- spellcasting ability
-- spell attack bonus
-- spell save DC
-- total slots
-- spent slots
+- The **Candle of Invocation** and **Chime of Opening** have one and ten uses respectively, with no recharge.
+- The **Helm of Brilliance** has four separate pools. Each spell consumes its corresponding gem.
+- The **Wind Fan** tracks attempts since dawn and shows the risk of breaking on the next cast. Resolve the roll and any resulting breakage at the table.
 
-Slots reset on a long rest.
+## Conditions and Concentration { #conditions }
 
-## Conditions
+In **Conditions**, tap the name of the concentration spell to open its details. Tap **×** to end concentration. Casting another concentration spell replaces the previous one. Undoing the cast promptly can restore the previous concentration.
 
-Conditions are managed manually.
-
-The app can import the condition list from DnDino, but it does not automatically apply removal logic or mechanical effects. Control remains with the player and the DM.
+You can also manage the character’s conditions from the **Conditions** card. Their effects during play are resolved at the table.
 
 ## Local DnDino Connection
 

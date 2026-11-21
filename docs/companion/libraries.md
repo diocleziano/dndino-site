@@ -114,6 +114,12 @@ These elements can be imported, exported, and associated with the character when
 
 Spells can be associated with a character, marked as prepared or not prepared, and shown in the sheet only when actually available.
 
+## Spells and Magic Items
+
+The spell editor has a **Concentration** switch. For SRD spells, its default comes from the **Duration** text. You can edit the duration and the **At higher levels** field used in the expandable spell summary.
+
+Give each magic-item effect a name, description, and, where applicable, a counter and recovery rule. You can link spells to the item. For a magic weapon, **Base Damage** and **Damage Type** override the linked weapon’s values when filled in.
+
 ## Import and Export
 
 The main libraries can be exported and imported as JSON, so you can move content between devices or recover it from DnDino.

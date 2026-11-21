@@ -114,6 +114,12 @@ Questi elementi possono essere importati, esportati e associati al personaggio q
 
 Gli incantesimi possono essere associati al personaggio, marcati come preparati o non preparati e mostrati in scheda solo quando sono realmente disponibili.
 
+## Incantesimi e oggetti magici
+
+Nell’editor di un incantesimo, **Concentrazione** è un interruttore. Per gli incantesimi SRD il valore iniziale deriva dalla **Durata**. Puoi modificare la durata e il campo **Ai livelli superiori**, che alimenta il riepilogo espandibile dell’incantesimo.
+
+Negli oggetti magici, organizza ogni effetto con un nome, una descrizione e, se serve, un contatore e la sua regola di recupero. Puoi associare incantesimi all’oggetto. Per un’arma magica, i campi **Danni base** e **Tipo danno**, se compilati, sostituiscono quelli dell’arma associata.
+
 ## Importazione ed esportazione
 
 Le librerie principali possono essere esportate e importate in JSON, così puoi spostare contenuti tra dispositivi o recuperarli da DnDino.

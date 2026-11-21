@@ -24,57 +24,44 @@ La sezione **Combattimento** raccoglie le informazioni che servono più spesso:
 
 ## Attacchi
 
-Gli attacchi sono pensati per le armi.
+![Sezione Attacchi con illustrazione dell’avatar e schede delle armi](../images/hero/it-attacks.webp){ .img-shot loading=lazy }
 
-Ogni attacco può avere:
+Usa **Aggiungi attacco** per creare una scheda o partire da un’arma. Nel selettore, il **+** aggiunge l’arma al tuo attacco, mentre la descrizione si può espandere per leggerla per intero. Proprietà, padronanza, effetti e incantesimi collegati sono raggruppati in pulsanti che aprono i dettagli.
 
-- nome
-- icona
-- proprietà
-- padronanza
-- competenza
-- caratteristica usata per colpire
-- bonus al tiro per colpire
-- danno principale
-- danni aggiuntivi
-- bonus ai danni
-- progressioni di classe usate nei danni o nei bonus
-- eventuali danni aggiuntivi con tipo di danno separato
+La scheda mostra tiro per colpire, danni base e danni aggiuntivi. Tocca una proprietà, la padronanza attiva o il nome di un effetto per leggerne la descrizione. Un’arma magica può avere più effetti distinti, per esempio l’attacco come azione bonus della **Scimitarra della velocità**. Il pulsante **Modifica** è in alto nella scheda. Su iPad puoi scorrere orizzontalmente le schede sotto l’illustrazione.
 
-La visualizzazione mostra il bonus totale e una sintesi dei modificatori che lo compongono.
+## Incantesimi e poteri { #incantesimi }
 
-Se l'arma ha una padronanza attiva, la scheda mostra la padronanza in modo compatto. La descrizione completa può essere consultata senza riempire tutta la card dell'attacco.
+![Sezione Incantesimi e poteri con l’illustrazione dell’incantatrice e la lista del terzo livello](../images/hero/it-spells.webp){ .img-shot loading=lazy }
 
-## Incantesimi
+Tocca un livello sulla figura dell’incantatore per aprire i suoi incantesimi. Tocca la scena fuori dai livelli per chiudere la lista. Il selettore numerato cambia l’animazione del percorso magico e ricorda lo stile scelto.
 
-Gli incantesimi associati al personaggio sono organizzati per livello.
+- **Preparati** mostra gli incantesimi pronti al lancio. **Tutti** include anche gli altri incantesimi associati.
+- Il riepilogo mostra gli incantesimi effettivamente preparati rispetto al limite della classe. I trucchetti hanno un contatore e un limite propri per classe. Raggiunto il limite, rimuovine uno prima di aggiungerne un altro.
+- Quando compare **Ai livelli successivi**, apri la sezione per vedere come cambiano danni, bersagli, durata o altri effetti. Per i trucchetti il testo indica il potenziamento legato al livello del personaggio.
+- Il riquadro dello **strumento magico** mostra i dettagli del focus quando li apri. Se lo strumento ha cariche, puoi consultare l’effetto e la regola di recupero e gestire il suo contatore.
 
-I trucchetti sono sempre disponibili. Gli altri incantesimi possono essere marcati come:
+## Slot incantesimo e lancio { #slot-incantesimo }
 
-- **Preparato**
-- **Non Preparato**
+Premi **Utilizza** per spendere uno slot del livello base. La freccia accanto mostra gli slot superiori rimasti, anche se il testo dell’incantesimo non prevede effetti aggiuntivi. **Annulla** sostituisce brevemente il pulsante e permette di recuperare lo slot entro cinque secondi.
 
-Nella scheda generale e in combattimento vengono mostrati solo gli incantesimi preparati.
+La lista indica gli **Slot disponibili** e permette di correggere manualmente il conteggio. I gruppi di slot seguono il tipo di magia del personaggio. Gli **Slot aggiuntivi** si configurano a parte. Il riposo lungo ripristina gli slot secondo le regole applicabili alla fonte.
 
-## Slot incantesimo
+### Lanciare tramite un oggetto
 
-Gli slot sono separati per classe o sottoclasse quando più origini forniscono magia.
+Il menu dell’oggetto mostra la fonte, la disponibilità e il costo. Il lancio aggiorna lo stesso contatore che trovi in **Equipaggiamento**, comprese le riserve legate a un singolo effetto. Se hai preparato l’incantesimo anche come personaggio, puoi scegliere tra uno slot personale e l’oggetto. **Annulla** ripristina anche le cariche o gli usi spesi tramite l’oggetto.
 
-Per ogni origine vengono mostrati:
+Esempi dal catalogo SRD:
 
-- caratteristica da incantatore
-- bonus attacco con incantesimo
-- CD tiro salvezza incantesimo
-- slot totali
-- slot spesi
+- **Candela dell’invocazione** e **Campana dell’apertura** hanno rispettivamente uno e dieci usi, senza ricarica.
+- L’**Elmo dello splendore** ha quattro riserve distinte. Ogni incantesimo consuma il proprio tipo di gemma.
+- Il **Ventaglio del vento** tiene traccia dei tentativi dall’ultima alba e mostra il rischio di rottura del prossimo lancio. Al tavolo si decide il risultato del tiro e si gestisce l’eventuale rottura.
 
-Gli slot si ripristinano con il riposo lungo.
+## Condizioni e concentrazione { #condizioni }
 
-## Condizioni
+In **Condizioni**, il nome dell’incantesimo a concentrazione apre i suoi dettagli. La **×** termina la concentrazione. Lanciare un altro incantesimo a concentrazione sostituisce quello precedente. Se annulli subito il lancio, l’app può ripristinare la concentrazione precedente.
 
-Le condizioni sono gestite manualmente.
-
-L'app importa la lista delle condizioni da DnDino, ma non applica automaticamente logiche di rimozione o effetti meccanici. Questo lascia il controllo al giocatore e al master.
+Dal riquadro **Condizioni** puoi anche gestire gli stati del personaggio. La risoluzione dei loro effetti durante il gioco rimane al tavolo.
 
 ## Collegamento locale con DnDino
 

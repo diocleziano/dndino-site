@@ -25,11 +25,11 @@ DnDino Hero ti permette di gestire:
 
 L'obiettivo non è sostituire il manuale, ma darti una scheda flessibile in cui inserire contenuti ufficiali, contenuti personalizzati e materiale della tua campagna.
 
-## Filosofia della scheda
+## Temi e contenuti { #filosofia-della-scheda }
 
-La scheda è pensata per essere generica.
+Puoi cambiare il tema dalle impostazioni. Ogni sezione principale usa illustrazioni coordinate, mentre l’avatar scelto in **Identità** compare nell’equipaggiamento, negli attacchi e nella scena degli incantesimi.
 
-Questo significa che l'app non deve contenere per forza classi, specie, talenti o regole già pronte. Puoi crearle, importarle o duplicarle secondo le esigenze del tuo tavolo.
+Il catalogo include contenuti **SRD 5.2.1**. Puoi affiancarli a contenuti personali, importarli o riutilizzarli per più personaggi.
 
 I dati riutilizzabili sono separati dal singolo personaggio:
 
@@ -51,6 +51,8 @@ La modalità preferita si sceglie dalle impostazioni.
     La scheda compatta è utile durante la sessione, quando vuoi vedere rapidamente punti ferita, classe armatura, iniziativa, tiri salvezza, attacchi, incantesimi e risorse.
 
 La scheda compatta è pensata anche per iPhone: comprime le informazioni principali, usa pannelli richiudibili e lascia accessibili le azioni più frequenti come punti ferita, dadi vita, riposi, condizioni, attacchi e incantesimi preparati.
+
+Scopri come [creare e personalizzare il personaggio](character-sheet.md) e come [usare attacchi, incantesimi e contatori al tavolo](table-play.md).
 
 ## Collegamento con DnDino
 

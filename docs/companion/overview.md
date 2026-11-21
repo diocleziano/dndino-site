@@ -25,11 +25,11 @@ DnDino Hero lets you manage:
 
 The goal is not to replace the rulebook. The app gives you a flexible sheet where you can enter official content, custom content, and campaign material.
 
-## Sheet Philosophy
+## Themes and Content { #sheet-philosophy }
 
-The sheet is intentionally generic.
+You can change the theme in Settings. The main sections have coordinated illustrations. The avatar you choose in **Identity** appears in equipment, attacks, and the spellcasting scene.
 
-Classes, species, feats, spells, and rules can be created, imported, duplicated, and reused as needed.
+The catalog includes **SRD 5.2.1** content. You can use it alongside your own content, import it, and reuse it across characters.
 
 Reusable data is separated from the individual character:
 
@@ -49,6 +49,8 @@ You can choose the preferred mode from settings.
 
 !!! tip
     The compact sheet is especially useful during play, when you want quick access to hit points, armor class, initiative, saving throws, attacks, spells, and resources.
+
+See how to [create and customize a character](character-sheet.md) and [use attacks, spells, and counters at the table](table-play.md).
 
 ## DnDino Connection
 
