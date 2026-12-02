@@ -246,6 +246,12 @@ La differenza tra:
 
 verrà approfondita nella sottopagina dedicata ai **Personaggi**.
 
+#### Dettagli degli eroi {#hero-details}
+
+Nella lista degli eroi, apri **Dettagli**. **Consumabili** riunisce le progressioni a consumo e gli slot incantesimi. I dadi vita per classe e le progressioni fisse hanno sezioni separate.
+
+Quando un eroe incosciente ha PF negativi ma superiori al valore negativo dei suoi PF massimi, il pannello mostra i successi e i fallimenti registrati nello scontro in corso o in pausa, fino a tre per tipo. Il riepilogo è di sola lettura e scompare quando l’eroe viene stabilizzato, guarisce o muore.
+
 ### Sessioni
 
 ![Pannello Sessioni](../images/en_dashavv_sessioni.png){ .img-shot }

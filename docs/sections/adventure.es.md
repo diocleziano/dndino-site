@@ -246,6 +246,12 @@ La diferencia entre:
 
 se explica con más detalle en la página dedicada a **Personajes**.
 
+#### Detalles de los héroes {#hero-details}
+
+En la lista de héroes, abre **Detalles**. **Consumibles** agrupa los recursos de clase que se gastan y los espacios de conjuro. Los dados de golpe por clase y los rasgos fijos tienen sus propias secciones.
+
+Si un héroe inconsciente tiene PG negativos pero superiores al valor negativo de sus PG máximos, el panel muestra hasta tres éxitos y tres fallos registrados en el combate activo o en pausa. El resumen es de solo lectura y desaparece cuando el héroe se estabiliza, se recupera o muere.
+
 ### Sesiones
 
 ![Panel Sesiones](../images/en_dashavv_sessioni.png){ .img-shot }

@@ -74,6 +74,12 @@ A **clonagem** cria uma nova ficha base a partir de uma já existente, copiando 
 - partir de um NPC já preparado
 - construir rapidamente várias fichas com estrutura parecida
 
+## Enquadramento do retrato {#portrait-framing}
+
+Na ficha de um herói, PNJ ou monstro, abre **Imagens** e escolhe **Enquadramento** no retrato. Seleciona uma pré-visualização quadrada, vertical ou horizontal. Arrasta a imagem na direção indicada ou usa as setas do teclado. Podes repor a posição predefinida.
+
+Clica em **Aplicar** e depois em **Salvar** na ficha. O enquadramento aparece nas pré-visualizações, incluindo nos painéis e no ecrã dos jogadores. Também podes ajustar os retratos do SRD incluídos. A imagem original continua disponível na íntegra.
+
 ## Links internos nos textos da personagem
 
 Uma das funções mais úteis da ficha base, sobretudo para **NPC** e **Monstros**, é o sistema de **links internos** nos campos rich text.

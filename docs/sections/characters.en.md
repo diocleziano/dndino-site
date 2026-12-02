@@ -74,6 +74,12 @@ It is especially useful when you want to:
 - start from a prepared NPC
 - quickly build several records with the same structure
 
+## Portrait framing {#portrait-framing}
+
+On a hero, NPC, or monster sheet, open **Images** and choose **Framing** on the portrait. Select a square, portrait, or landscape preview. Drag the image along the indicated axis or use the arrow keys. Use **Reset framing** to restore the default position.
+
+Click **Apply**, then **Save** on the sheet. The framing is used in previews, including dashboards and the player screen. You can also adjust the included SRD portraits. The full original image remains available.
+
 ## Internal Links in Character Text
 
 One of the most useful features of the base sheet, especially for **NPCs** and **Monsters**, is the system of **internal links** inside rich text fields.

@@ -246,6 +246,12 @@ Der Unterschied zwischen:
 
 wird auf der Unterseite **Charaktere** ausführlicher erklärt.
 
+#### Heldendetails {#hero-details}
+
+Öffne in der Heldenliste **Details**. **Verbrauchbare Ressourcen** fasst verbrauchbare Klassenressourcen und Zauberplätze zusammen. Trefferwürfel nach Klasse und feste Klassenmerkmale haben eigene Abschnitte.
+
+Hat ein bewusstloser Held negative TP, die über dem negativen Wert seiner maximalen TP liegen, zeigt der Bereich bis zu drei Erfolge und drei Fehlschläge aus dem laufenden oder pausierten Kampf. Die Anzeige dient zur Übersicht und verschwindet, sobald der Held stabilisiert wird, sich erholt oder stirbt.
+
 ### Sitzungen
 
 ![Sitzungen-Panel](../images/en_dashavv_sessioni.png){ .img-shot }

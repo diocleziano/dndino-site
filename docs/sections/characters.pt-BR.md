@@ -74,6 +74,12 @@ Ela é especialmente útil quando você quer:
 - partir de um NPC já preparado
 - construir rapidamente várias fichas com estrutura semelhante
 
+## Enquadramento do retrato {#portrait-framing}
+
+Na ficha de um herói, PNJ ou monstro, abra **Imagens** e escolha **Enquadramento** no retrato. Selecione uma prévia quadrada, vertical ou horizontal. Arraste a imagem na direção indicada ou use as setas do teclado. Você pode restaurar a posição padrão.
+
+Clique em **Aplicar** e depois em **Salvar** na ficha. O enquadramento aparece nas prévias, inclusive nos painéis e na tela dos jogadores. Você também pode ajustar os retratos do SRD incluídos. A imagem original continua disponível por inteiro.
+
 ## Links internos nos textos do personagem
 
 Uma das funções mais úteis da ficha base, especialmente para **NPCs** e **Monstros**, é o sistema de **links internos** nos campos rich text.

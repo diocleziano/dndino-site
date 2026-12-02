@@ -246,6 +246,12 @@ The difference between:
 
 is explained in more detail in the dedicated **Characters** page.
 
+#### Hero details {#hero-details}
+
+In the hero list, open **Details**. **Consumables** groups expendable class resources and spell slots. Hit Dice by class and fixed class features have separate sections.
+
+When an unconscious hero has negative HP above the negative of their maximum HP, the panel shows successes and failures recorded in the active or paused encounter, up to three of each. The summary is read-only and disappears when the hero stabilizes, recovers, or dies.
+
 ### Sessions
 
 ![Sessions panel](../images/en_dashavv_sessioni.png){ .img-shot }

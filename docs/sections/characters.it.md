@@ -75,6 +75,12 @@ La **clonazione** crea una nuova scheda base partendo da una già esistente, cop
 - partire da un PNG già impostato
 - costruire rapidamente più schede con struttura simile
 
+## Inquadratura del ritratto {#portrait-framing}
+
+Nella scheda di un eroe, PNG o mostro, apri **Immagini** e scegli **Inquadratura** sul ritratto. Seleziona un’anteprima quadrata, verticale o orizzontale. Trascina l’immagine lungo l’asse indicato o usa le frecce della tastiera. Con **Ripristina inquadratura** torni alla posizione predefinita.
+
+Premi **Applica**, poi **Salva** nella scheda. L’inquadratura si usa nelle anteprime, anche nelle dashboard e sullo Schermo giocatori. Puoi regolare anche i ritratti SRD inclusi. Il file originale resta disponibile per la visualizzazione integrale.
+
 ## Link interni nei testi del personaggio
 
 Una delle funzioni più utili della scheda base, soprattutto per **PNG** e **Mostri**, è il sistema dei **link interni** nei campi rich text.

@@ -74,6 +74,12 @@ Das ist besonders nützlich, wenn du:
 - von einem bereits vorbereiteten NSC ausgehen möchtest
 - schnell mehrere Datensätze mit ähnlicher Struktur aufbauen willst
 
+## Bildausschnitt des Porträts {#portrait-framing}
+
+Öffne im Bogen eines Helden, NSC oder Monsters **Bilder** und wähle beim Porträt **Bildausschnitt**. Wähle eine quadratische Vorschau, Hoch- oder Querformat. Ziehe das Bild in der angezeigten Richtung oder verwende die Pfeiltasten. Setze den Bildausschnitt bei Bedarf auf die Standardposition zurück.
+
+Klicke auf **Anwenden** und danach im Bogen auf **Speichern**. Der Bildausschnitt erscheint in den Vorschauen, auch in den Übersichten und auf dem Spielerbildschirm. Du kannst auch mitgelieferte SRD-Porträts anpassen. Das vollständige Originalbild bleibt verfügbar.
+
 ## Interne Links in Charaktertexten
 
 Eine der nützlichsten Funktionen des Basisblatts, besonders für **NSC** und **Monster**, ist das System der **internen Links** in Rich-Text-Feldern.

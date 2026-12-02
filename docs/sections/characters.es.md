@@ -74,6 +74,12 @@ Es especialmente útil cuando quieres:
 - partir de un PNJ ya preparado
 - construir rápidamente varias fichas con una estructura parecida
 
+## Encuadre del retrato {#portrait-framing}
+
+En la ficha de un héroe, PNJ o monstruo, abre **Imágenes** y elige **Encuadre** en el retrato. Selecciona una vista previa cuadrada, vertical u horizontal. Arrastra la imagen en la dirección indicada o usa las flechas del teclado. Puedes restablecer la posición predeterminada.
+
+Pulsa **Aplicar** y luego **Guardar** en la ficha. El encuadre se usa en las vistas previas, incluidos los paneles y la pantalla de jugadores. También puedes ajustar los retratos del SRD incluidos. La imagen original sigue disponible completa.
+
 ## Enlaces internos en los textos del personaje
 
 Una de las funciones más útiles de la ficha base, sobre todo para **PNJ** y **Monstruos**, es el sistema de **enlaces internos** en los campos rich text.

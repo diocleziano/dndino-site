@@ -246,6 +246,12 @@ A diferença entre:
 
 será aprofundada na página dedicada a **Personagens**.
 
+#### Detalhes dos heróis {#hero-details}
+
+Na lista de heróis, abra **Detalhes**. **Consumíveis** reúne os recursos de classe que podem ser gastos e os espaços de magia. Os dados de vida por classe e os recursos fixos têm seções próprias.
+
+Se um herói inconsciente tiver PV negativos, mas acima do valor negativo dos seus PV máximos, o painel mostra até três sucessos e três falhas registrados no combate em andamento ou pausado. O resumo é somente para consulta e desaparece quando o herói é estabilizado, se recupera ou morre.
+
 ### Sessões
 
 ![Painel Sessões](../images/en_dashavv_sessioni.png){ .img-shot }

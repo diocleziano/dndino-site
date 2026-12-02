@@ -246,6 +246,12 @@ La différence entre :
 
 sera approfondie dans la page dédiée aux **Personnages**.
 
+#### Détails des héros {#hero-details}
+
+Dans la liste des héros, ouvrez **Détails**. **Ressources consommables** regroupe les ressources de classe à dépenser et les emplacements de sorts. Les dés de vie par classe et les aptitudes fixes ont leurs propres rubriques.
+
+Si un héros inconscient a des PV négatifs mais supérieurs à l’opposé de ses PV maximum, le panneau affiche jusqu’à trois réussites et trois échecs enregistrés dans le combat en cours ou en pause. Le récapitulatif est en lecture seule et disparaît si le héros est stabilisé, récupère ou meurt.
+
 ### Sessions
 
 ![Panneau Sessions](../images/en_dashavv_sessioni.png){ .img-shot }

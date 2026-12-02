@@ -74,6 +74,12 @@ Il est particulièrement utile pour :
 - partir d'un PNJ déjà préparé
 - construire rapidement plusieurs fiches avec une structure similaire
 
+## Cadrage du portrait {#portrait-framing}
+
+Dans la fiche d’un héros, d’un PNJ ou d’un monstre, ouvrez **Images** et choisissez **Cadrage** sur le portrait. Choisissez un aperçu carré, vertical ou horizontal. Faites glisser l’image dans la direction indiquée ou utilisez les touches fléchées. Vous pouvez rétablir le cadrage par défaut.
+
+Cliquez sur **Appliquer**, puis sur **Enregistrer** dans la fiche. Le cadrage s’applique aux aperçus, y compris dans les tableaux de bord et sur l’écran des joueurs. Les portraits SRD fournis sont également réglables. L’image originale reste disponible en entier.
+
 ## Liens internes dans les textes du personnage
 
 L'une des fonctions les plus utiles de la fiche de base, surtout pour les **PNJ** et les **Monstres**, est le système de **liens internes** dans les champs rich text.
