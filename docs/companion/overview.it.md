@@ -1,95 +1,38 @@
-# DnDino Hero
+# Guida a DnDino Hero
 
 ![DnDino Hero](../images/icons/dndino-hero-icon.png){ .img-logo }
 
-**DnDino Hero** è l'app per i giocatori che vogliono tenere la scheda del proprio personaggio su iPad e iPhone.
+DnDino Hero è la scheda del giocatore per iPhone e iPad. Puoi usarla da sola oppure collegarla a DnDino per inviare la scheda al Master, condividere lo stato durante la sessione e scrivere in chat privata.
 
-Nasce per funzionare insieme a DnDino durante il gioco al tavolo, ma può essere usata anche da sola come scheda digitale completa.
+![Scheda d’avventura su iPad con avatar, riepilogo del personaggio e tab Stato](../images/hero/current-it-adventure-sheet.jpg){ .img-hero }
 
-## A cosa serve
+## Inizia da qui
 
-DnDino Hero ti permette di gestire:
+1. Scegli **Crea personaggio** e segui la procedura guidata. Puoi riprendere una bozza.
+2. Completa identità, specie, background, classe e caratteristiche. Se il personaggio usa la magia, controlla i contatori di incantesimi e trucchetti per classe.
+3. Apri **Scheda Completa**. Tocca il personaggio o **Seleziona Avatar** per configurare il ritratto.
+4. Prepara attacchi, incantesimi ed equipaggiamento per la sessione. Puoi partire dai cataloghi SRD 5.2.1 o inserire i tuoi contenuti.
 
-- identità del personaggio
-- specie e background
-- classe, sottoclasse e multiclasse
-- caratteristiche, abilità e tiri salvezza
-- punti ferita, dadi vita, riposi e condizioni
-- attacchi con armi
-- incantesimi e slot
-- talenti
-- equipaggiamento
-- note testuali e note disegnate
-- collegamento locale con DnDino
-- chat privata con il DM
+## Percorsi della guida
 
-L'obiettivo non è sostituire il manuale, ma darti una scheda flessibile in cui inserire contenuti ufficiali, contenuti personalizzati e materiale della tua campagna.
+| Per fare questo | Apri |
+| --- | --- |
+| Creare il personaggio, avanzare di livello, gestire talenti e note | [Scheda personaggio](character-sheet.md) |
+| Configurare il ritratto, le armi in mano, il gruppo e lo scenario | [Scheda d’avventura e avatar](avatar.md) |
+| Applicare danni e cure, lanciare incantesimi e usare i dadi | [Combattimento e tavolo](table-play.md) |
+| Gestire ciò che indossi, lo zaino, le monete e gli oggetti magici | [Equipaggiamento](equipment.md) |
+| Creare e riusare contenuti di campagna | [Librerie](libraries.md) |
+| Abbinarti al Master, inviare la scheda o aprire la chat | [Collegamento con DnDino](dndino-sync.md) |
+| Esportare contenuti e recuperare un backup | [Import, export e backup](import-backup.md) |
 
-## Temi e contenuti { #filosofia-della-scheda }
+## Aspetto e aiuto { #filosofia-della-scheda }
 
-Puoi cambiare il tema dalle impostazioni. Ogni sezione principale usa illustrazioni coordinate, mentre l’avatar scelto in **Identità** compare nell’equipaggiamento, negli attacchi e nella scena degli incantesimi.
+In **Impostazioni → Aspetto → Visualizzazione scheda completa** scegli **Scheda d’avventura**, **Scheda normale** o **Scheda compatta**. Nella stessa pagina puoi scegliere tema e, se disponibili, modificare il riquadro dei PF e l’opacità dei pannelli. Puoi assegnare un tema al singolo personaggio da **Identità**. Su iPhone alcuni controlli si dispongono in verticale.
 
-Il catalogo include contenuti **SRD 5.2.1**. Puoi affiancarli a contenuti personali, importarli o riutilizzarli per più personaggi.
+Tocca il **?** nella barra della scheda o delle sezioni per riaprire la guida integrata. Da **Impostazioni → Supporto → Apri guida online** arrivi a questa guida nella lingua dell’app.
 
-I dati riutilizzabili sono separati dal singolo personaggio:
+![Impostazioni Aspetto con la scelta del tema e dell’opacità](../images/hero/current-it-appearance.jpg){ .img-shot loading=lazy }
 
-- una **classe** può essere associata a più personaggi
-- una **specie** può essere riutilizzata senza reinserire ogni tratto
-- un **background** può essere richiamato da più schede
-- incantesimi, talenti e regole possono essere importati e associati quando servono
+## Prova e acquisto
 
-## Scheda completa e scheda compatta
-
-DnDino Hero prevede due modi principali per consultare il personaggio:
-
-- **Scheda Completa**, più ricca e dettagliata
-- **Scheda Compatta**, più densa e pensata per avere molte informazioni in poco spazio
-
-La modalità preferita si sceglie dalle impostazioni.
-
-!!! tip
-    La scheda compatta è utile durante la sessione, quando vuoi vedere rapidamente punti ferita, classe armatura, iniziativa, tiri salvezza, attacchi, incantesimi e risorse.
-
-La scheda compatta è pensata anche per iPhone: comprime le informazioni principali, usa pannelli richiudibili e lascia accessibili le azioni più frequenti come punti ferita, dadi vita, riposi, condizioni, attacchi e incantesimi preparati.
-
-Scopri come [creare e personalizzare il personaggio](character-sheet.md) e come [usare attacchi, incantesimi e contatori al tavolo](table-play.md).
-
-## Collegamento con DnDino
-
-La comunicazione con DnDino è pensata per il gioco locale al tavolo, sulla stessa rete o a distanza ravvicinata.
-
-Da Hero puoi cercare una sessione DnDino attiva, collegarti all'avventura del master e inviare il personaggio attivo. Quando un collegamento è già stato fatto in passato, la hero della scheda mostra anche un collegamento rapido all'ultimo DnDino usato, con nome del master e avventura.
-
-Il collegamento può sincronizzare:
-
-- punti ferita attuali, massimi e temporanei
-- classe armatura
-- condizioni
-- dadi vita spesi
-- ispirazione eroica
-- dati principali del personaggio esportato verso DnDino
-
-Quando DnDino è in combattimento, gli aggiornamenti vengono applicati al partecipante collegato. Hero può tentare di riconnettersi quando torna in primo piano. Con il nuovo aggiornamento di entrambe le app, è Hero a inviare la scheda iniziale: le eventuali differenze vengono risolte dal Master prima della live. Sono inclusi anche progressioni e slot supportati.
-
-Consulta la [guida passo passo al collegamento](dndino-sync.md), disponibile anche dal menu laterale della guida. Nell'app la trovi da **Impostazioni → Supporto → Apri guida online**.
-
-## Chat privata con il DM
-
-Se il personaggio è collegato a DnDino e la live è attiva, puoi usare la sezione **Messaggio privato al DM**.
-
-La chat è testuale, separata per dispositivo e personaggio, e mostra i messaggi con uno stile a bolle. Su DnDino il DM può aprire la chat dal pannello del collegamento, dalla card del personaggio avventura o dalle azioni rapide durante il combattimento.
-
-## Da dove iniziare
-
-Il percorso consigliato è:
-
-1. crea il tuo personaggio
-2. inserisci identità, specie e background
-3. scegli o crea la classe
-4. completa caratteristiche, punti ferita, classe armatura e iniziativa
-5. aggiungi attacchi, incantesimi, talenti ed equipaggiamento
-6. abilita il backup iCloud se vuoi proteggere i dati
-7. se giochi con DnDino, collega il personaggio all'avventura del master
-
-!!! note
-    I contenuti restano locali al dispositivo, salvo le funzioni di backup iCloud quando abilitate nelle impostazioni.
+Puoi attivare una prova gratuita di 10 giorni, con il tema Ambra, il riquadro PF standard e un personaggio alla volta. Alla scadenza puoi consultare le schede salvate e lanciare i dadi. Modifica, dettagli, librerie, esportazione e Live richiedono lo sblocco con un acquisto una tantum. Se hai già acquistato Hero, apri **Impostazioni → Licenza DnDino Hero → Ripristina acquisti** usando lo stesso account Apple.

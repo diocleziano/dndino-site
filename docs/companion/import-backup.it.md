@@ -1,68 +1,21 @@
 # Import, export e backup
 
-DnDino Hero salva i dati localmente sul dispositivo.
+Usa i file JSON per condividere contenuti delle librerie. Usa **Backup iCloud** per salvare o ripristinare insieme personaggi, librerie, immagini e personalizzazioni del catalogo.
 
-Per proteggere e spostare i contenuti sono previste funzioni di importazione, esportazione e backup.
+## Importa o esporta contenuti { #json }
 
-## Importazione da DnDino
+1. Apri la [libreria](libraries.md) di classi, specie, background, incantesimi, talenti o regole.
+2. Usa **Importa** e scegli un file JSON compatibile in File. Se ci sono nomi già presenti, verifica le opzioni proposte prima di confermare.
+3. Per condividere o archiviare quei contenuti, usa **Esporta** nella libreria e scegli dove salvare il file. Per inviare tutta la scheda al Master, usa [Collegamento DnDino](dndino-sync.md).
 
-L'app può importare file JSON prodotti da DnDino per:
+## Crea un backup iCloud { #icloud }
 
-- incantesimi
-- talenti
-- regole
-- classi
-- specie
-- background
+Apri **Impostazioni → Backup iCloud** e verifica che iCloud Drive sia disponibile per Hero. Attiva **Backup automatico**, oppure usa **Esegui backup ora** per creare una copia manuale. Controlla l’esito e la data del backup prima di passare a un altro dispositivo. La selezione del personaggio attivo resta locale.
 
-Questo permette di preparare o conservare contenuti in DnDino e poi portarli nella scheda del giocatore.
+## Ripristina da iCloud { #restore }
 
-## Esportazione
+Apri **Impostazioni → Backup iCloud → Ripristina da iCloud**. Verifica data e dispositivo di origine quando sono indicati, poi conferma **Sostituisci**. Il ripristino sostituisce i dati locali con quelli della copia. Per le copie più recenti, dalle impostazioni puoi scegliere se il controllo all’avvio chiede conferma, ripristina automaticamente o lascia il ripristino manuale.
 
-Gli stessi contenuti possono essere esportati da DnDino Hero.
+## Reset dell’app { #reset }
 
-L'esportazione serve per:
-
-- trasferire dati su un altro dispositivo
-- creare una copia manuale
-- condividere una classe, una specie o un background personalizzato
-- riutilizzare contenuti tra più installazioni
-
-## Backup iCloud
-
-Nelle impostazioni puoi abilitare il backup iCloud.
-
-Il backup è pensato come copia completa del database dell'app.
-
-Quando non ci sono personaggi e l'app trova un backup disponibile, può proporre il ripristino.
-
-L'app può eseguire un backup quando viene mandata in background o chiusa. All'avvio controlla se esiste un backup più recente e, in base alle impostazioni, può ripristinarlo automaticamente, chiedere conferma o lasciare il controllo manuale.
-
-!!! warning
-    Il ripristino sostituisce i dati locali con quelli presenti nel backup. Usalo solo quando vuoi davvero recuperare quella copia.
-
-!!! note
-    La scelta del personaggio attivo resta locale al dispositivo. Questo permette di usare due dispositivi con lo stesso account iCloud mantenendo selezionati personaggi diversi.
-
-## Immagini
-
-Le immagini associate ai personaggi vengono copiate dentro l'app.
-
-Quando elimini il record di un'immagine, anche il file collegato deve essere rimosso. Questo evita di lasciare immagini orfane inutili nello spazio dell'app.
-
-Le icone personalizzate degli attacchi vengono salvate in una forma adatta all'app, così non serve conservare immagini originali troppo grandi.
-
-## Collegamenti con DnDino
-
-Il collegamento locale con DnDino non sostituisce il backup iCloud.
-
-Il backup serve a proteggere o spostare i dati dell'app. Il collegamento con DnDino serve invece alla sessione di gioco: associa un dispositivo Hero a un'avventura attiva, sincronizza lo stato del personaggio e abilita la chat privata con il DM.
-
-Se un collegamento non è più corretto, DnDino può rimuovere le associazioni salvate e Hero può tentare di collegarsi di nuovo.
-
-## Consigli pratici
-
-- abilita iCloud se vuoi una protezione automatica dei dati
-- esporta manualmente contenuti importanti prima di grandi modifiche
-- importa contenuti riutilizzabili una volta sola e poi associali ai personaggi
-- evita duplicati se vuoi mantenere ordinate classi, specie, background e incantesimi
+**Impostazioni → Reset** permette di riproporre la guida iniziale o di riportare l’app ai valori iniziali. Il reset completo elimina dati e personalizzazioni locali. Se Hero trova una copia iCloud, puoi recuperarla o lasciare l’app vuota. Se scegli **Lascia vuoto**, il prossimo backup sostituisce quello precedente.

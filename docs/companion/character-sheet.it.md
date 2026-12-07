@@ -1,179 +1,36 @@
 # Scheda personaggio
 
-![Scheda completa di Aster Emberveil su iPad](../images/hero/it-sheet.webp){ .img-hero }
+Dalla barra laterale puoi aprire le singole sezioni o tornare a **Scheda Completa**. Per ritratto, inquadratura e tab della scena, segui la [guida alla Scheda d’avventura](avatar.md).
 
-La scheda personaggio è il centro di DnDino Hero.
+## Crea e seleziona un personaggio { #creation }
 
-È organizzata in sezioni, così puoi lavorare su una parte specifica senza dover scorrere sempre tutta la scheda.
+1. Apri il selettore del personaggio e scegli **Crea personaggio**.
+2. In **Identità** inserisci il nome, scegli specie e background, aggiungi le lingue parlate e scegli un avatar. Puoi correggere le scelte dopo la creazione.
+3. Completa classe, livello, caratteristiche ed equipaggiamento. Nel passaggio della magia controlla i limiti di incantesimi e trucchetti per ciascuna classe.
+4. Salva e apri il personaggio. Se interrompi la creazione puoi riprendere la bozza.
 
-## Sezioni principali
+## Identità, specie e background { #identita }
 
-Le sezioni principali sono:
+Da **Identità** puoi aggiornare il profilo, il nome del giocatore, divinità, allineamento, storia e aspetto. Nella **Galleria** raccogli le immagini. Tocca la copertina per aprirla e usa l’inquadratura per spostare o ingrandire la foto. Il nome del giocatore aiuta il Master a riconoscere la scheda durante il collegamento.
 
-- **Scheda Completa**
-- **Identità**
-- **Caratteristiche**
-- **Abilità e Tiri salvezza**
-- **Specie e Background**
-- **Classe**
-- **Incantesimi e poteri**
-- **Attacchi**
-- **Talenti**
-- **Equipaggiamento**
-- **Condizioni**
-- **Note**
-- **Combattimento**
-- **Messaggio privato al DM**, quando il personaggio è collegato a DnDino
+In **Specie e Background** apri le voci per leggere tratti, competenze, incrementi e talento d’origine. I talenti concessi dal background appaiono anche in **Talenti**, con l’indicazione **Da background**.
 
-## Creazione guidata
+## Livelli, esperienza e multiclasse { #multiclasse }
 
-Scegli **Crea personaggio** per procedere per passaggi. Puoi riprendere una bozza salvata e modificare la specie o il background selezionato dalla schermata **Identità**. Nel passaggio degli incantesimi controlla i contatori per classe mentre associ trucchetti e incantesimi.
+Apri **Livello e PE** dalla scheda, oppure **Classe → Gestisci**. Modifica l’esperienza con il contatore e consulta la soglia per il livello successivo. Quando aggiungi un livello scegli a quale classe assegnarlo o aggiungi una nuova classe. La cronologia mostra l’ordine dei livelli e il percorso di ciascuna classe. Se riduci il livello, viene rimosso l’ultimo passaggio inserito. Il bonus di competenza segue il livello complessivo.
 
-## Identità
+Da **Classe** apri la tabella di progressione, scorri i livelli e consulta **Privilegi** e risorse sbloccate. Seleziona una sottoclasse quando disponibile per quel percorso. Per configurare una progressione riutilizzabile vedi [Librerie](libraries.md).
 
-In **Identità** trovi le informazioni narrative e descrittive del personaggio.
+![Finestra Livello e classi con esperienza e percorsi multiclasse](../images/hero/current-it-levels.jpg){ .img-shot loading=lazy }
 
-Qui puoi gestire:
+## Caratteristiche, abilità e tiri salvezza { #caratteristiche }
 
-- nome
-- nome del giocatore
-- divinità
-- allineamento
-- immagine di copertina
-- immagini collegate al personaggio
-- lingue parlate
-- aspetto
-- tratti caratteriali
-- storia
-- note
+Apri **Caratteristiche → Modifica** per aggiornare i punteggi. Il riquadro mostra punteggio, modificatore e tiro salvezza. In **Abilità e Tiri salvezza** controlla le competenze e il bonus da applicare alla prova o al TS richiesto. Dove compare un editor dei bonus, puoi verificare le singole voci e combinare valori fissi, caratteristiche, competenza e progressioni.
 
-La classe e la progressione dei livelli vengono gestite dal percorso classi, così anche il multiclasse rimane ordinato.
+![Pagina Caratteristiche con i sei punteggi e il riepilogo dello stato](../images/hero/current-it-abilities.jpg){ .img-shot loading=lazy }
 
-Il nome del giocatore viene usato anche nel collegamento con DnDino, così il master può capire meglio quale dispositivo e quale giocatore si sono collegati.
+## Talenti, note e altre sezioni { #notes }
 
-Da **Identità → Modifica avatar** personalizzi la figura usata nelle scene della scheda. Scorri sulla testa per cambiare la specie dell’avatar e al centro per cambiare abito. Gli abiti includono armatura, abito da avventura e veste da incantatore. Le varianti comprendono anche il dragonide.
+In **Talenti** apri il dettaglio per leggere i benefici. Quando un talento prevede un incremento o un effetto da applicare a una statistica, controlla e aggiorna la voce corrispondente. In **Note** puoi aggiungere titolo, categoria e testo oppure usare la penna nell’area di disegno. Le note di sessione e la storia in **Identità** si gestiscono da sezioni distinte.
 
-![Pagina Identità con Modifica avatar](../images/hero/it-identity.webp){ .img-shot loading=lazy }
-
-## Specie e Background
-
-**Specie e Background** mostra i tratti e il talento di origine. I talenti assegnati dal background si riconoscono dall’etichetta **Da background** e si gestiscono attraverso il background.
-
-![Sezione Specie e Background del personaggio](../images/hero/it-species.webp){ .img-shot loading=lazy }
-
-## Classe
-
-![Progressione del mago nella sezione Classe](../images/hero/it-class.webp){ .img-shot loading=lazy }
-
-In **Classe** trovi la progressione e le risorse di classe.
-
-## Caratteristiche
-
-La sezione **Caratteristiche** raccoglie i valori meccanici più usati:
-
-- caratteristiche
-- abilità
-- tiri salvezza
-- punti ferita
-- classe armatura
-- iniziativa
-- velocità
-- ispirazione eroica
-- dadi vita
-
-I bonus sono costruiti in modo modulare. Quando serve puoi aggiungere bonus fissi, caratteristiche, competenza o progressioni di classe.
-
-Nella scheda compatta le caratteristiche sono raccolte in un blocco molto denso, affiancato da punti ferita, dadi vita, classe armatura, iniziativa e ispirazione eroica quando lo spazio lo consente.
-
-![Riquadri delle caratteristiche](../images/hero/it-abilities.webp){ .img-shot loading=lazy }
-
-## Abilità e Tiri salvezza
-
-La pagina **Abilità e Tiri salvezza** permette di consultare competenze e modificatori. I riquadri della scheda e le illustrazioni delle sezioni seguono il tema scelto.
-
-![Sezione Abilità e Tiri salvezza](../images/hero/it-skills.webp){ .img-shot loading=lazy }
-
-## Punti ferita
-
-Il riquadro dei punti ferita permette di gestire:
-
-- PF massimi
-- PF attuali
-- PF temporanei
-- cure
-- danni
-- riposo breve
-- riposo lungo
-- dadi vita disponibili
-- tiri salvezza contro la morte
-
-Quando il personaggio scende a 0 PF, la scheda mostra la parte dedicata ai tiri salvezza contro la morte.
-
-I pulsanti per danni, cura e PF temporanei aprono un pannello dedicato. I riposi e i dadi vita sono separati dal riquadro principale, così restano leggibili anche su schermi stretti.
-
-## Classe armatura
-
-La classe armatura viene costruita con una somma di elementi:
-
-- base
-- caratteristiche
-- armatura
-- scudo
-- altri bonus
-
-Il riquadro mostra un'immagine diversa in base alla configurazione: armatura, scudo o schivata.
-
-## Multiclasse
-
-Il livello complessivo del personaggio è dato dalla somma dei livelli di tutte le classi.
-
-Quando aumenti di livello puoi scegliere quale classe far avanzare. Quando riduci il livello, l'app rimuove l'ultimo livello inserito, mantenendo lo storico del percorso.
-
-!!! note
-    Il bonus di competenza dipende dal livello complessivo del personaggio, non dal livello della singola classe.
-
-## Combattimento
-
-La sezione **Combattimento** mostra le informazioni più utili durante lo scontro:
-
-- stato del personaggio
-- punti ferita
-- classe armatura
-- iniziativa
-- velocità
-- tiri salvezza
-- condizioni
-- attacchi
-- incantesimi preparati
-- slot incantesimo
-- privilegi e risorse rilevanti
-
-È pensata per ridurre al minimo lo scorrimento durante la sessione.
-
-## Attacchi
-
-Per creare un attacco da un’arma, leggere proprietà e padronanza, o consultare gli effetti e i danni aggiuntivi di un’arma magica, usa la [guida agli attacchi](table-play.md#attacchi).
-
-## Equipaggiamento
-
-![Equipaggiamento indossato con la figura del dragonide](../images/hero/it-equipment.webp){ .img-shot loading=lazy }
-
-Usa **Indossato**, **Zaino** e **Borsello** per passare tra gli oggetti assegnati, gli altri oggetti e le monete. In **Indossato**, tocca uno slot dell’avatar o passa a **Armi**, **Scudo** o **Focus**. Il pannello mostra gli oggetti del gruppo, il loro stato di sintonia e i dettagli espandibili. Tocca il nome di un effetto per leggerlo senza allungare il riquadro.
-
-Dal **+** di **Armi** o **Armature** puoi aggiungere gli oggetti magici classificati per quella categoria. I selettori **Strumenti** e **Oggetti** offrono tutti gli oggetti magici. L’oggetto viene inserito nella categoria da cui hai aperto il selettore.
-
-In **Cariche degli oggetti** vedi dove si trova ogni oggetto (slot equipaggiato o zaino), il contatore delle cariche e le regole di recupero. Usa **−** e **+** per correggere il valore e la freccia circolare per il ripristino quando disponibile. La dicitura **All’alba** descrive il momento previsto dalle regole. Gli usi legati a effetti indipendenti hanno un proprio contatore.
-
-Gli oggetti che richiedono sintonia mostrano il relativo comando e il riepilogo indica quante sintonie hai usato. Vedi [il lancio tramite un oggetto](table-play.md#lanciare-tramite-un-oggetto) per gli incantesimi collegati.
-
-## Talenti
-
-![Talenti del personaggio con indicazione della provenienza](../images/hero/it-feats.webp){ .img-shot loading=lazy }
-
-## Note
-
-![Pagina Note con il taccuino del personaggio](../images/hero/it-notes.webp){ .img-shot loading=lazy }
-
-Le note possono avere titolo, categoria e testo.
-
-Puoi anche usare la scrittura a mano o la penna. L'area di disegno può mostrare uno sfondo bianco, a righe o a quadretti, e gli strumenti possono essere mostrati o nascosti.
+Per i [punti ferita, i riposi e i dadi](table-play.md), apri **Stato**. Da [Attacchi e incantesimi](table-play.md#attacchi) prepari le azioni e da [Equipaggiamento](equipment.md) gestisci gli oggetti.

@@ -1,83 +1,43 @@
 # Combat and Table Play
 
-DnDino Hero is designed to support the player during the session.
+Use **Complete Sheet → Status** while playing. Open **Attacks** or **Spells and Powers** in the sidebar to prepare or edit actions before the session.
 
-The sheet can be used without DnDino, but some features are intended for local table play.
+## Hit points, rests, and conditions { #status }
 
-## During Combat
+- Use the **Damage**, **Heal**, or **TEMP** buttons on the hit point card. To edit the values directly, tap the heart next to the portrait and enter the numbers or use **+** and **−**. The reset control restores current HP to maximum.
+- Check **Hit Dice**, then choose a **Short** or **Long** rest in the rest panel. Review the resources and slots recovered. When death saving throws appear, record successes and failures.
+- Use **Conditions → Manage** to apply or remove a condition. Tap its name to read the effect. For Exhaustion, adjust the level and set it to **0** to clear it.
+- Tap **Armor Class**, **Initiative**, or **Speed** to check contributions and modifiers. Use the crystal to gain or spend **Heroic Inspiration**.
 
-The **Combat** section collects the information you usually need most:
+## Attacks { #attacks }
 
-- hit points
-- temporary HP
-- armor class
-- initiative
-- speed
-- Heroic Inspiration
-- conditions
-- saving throws
-- attacks
-- prepared spells
-- spell slots
-- consumable features and resources
-- death saving throws, when the character is at 0 HP
+1. Open **Attacks → Add Attack**.
+2. Pick a weapon you own, choose a catalog weapon, or enter an attack manually. Use **+** in the picker to select the entry.
+3. Check the ability, proficiency, and applied bonuses. Set base damage and any additional damage, then save.
+4. Expand the card to check the attack bonus, damage, properties, and mastery. Use **Edit** to adjust the values. For a magic weapon, check its effects, linked spells, and attunement requirements.
 
-## Attacks
+![Attack cards showing attack values, properties, and mastery, in Italian](../images/hero/current-it-attacks.jpg){ .img-shot loading=lazy }
 
-![Attack view with character artwork and weapon cards](../images/hero/en-attacks.webp){ .img-shot loading=lazy }
+## Spells and powers { #spells }
 
-Choose **Add Attack** to create a card or start from a weapon. Tap **+** to add a weapon in the picker, or expand its description to read the full text. Properties, mastery, effects, and linked spells are grouped into buttons that open their details.
+Open **Spells and Powers** and choose a level. Switch from **Prepared** to **All** to see unprepared spells that are already assigned. Use **+** to manage the spell list. Check the preparation and cantrip counters by class and open **At Higher Levels** to see how an effect changes.
 
-Each attack card shows its attack roll, base damage, and any additional damage. Tap a property, active mastery, or named effect to read more. A magic weapon can have several separate effects, such as the bonus-action attack granted by a **Scimitar of Speed**. **Edit** is at the top of the card. On iPad, swipe horizontally through the cards below the illustration.
+![Spells page showing the caster, selected level, and spell-slot groups, in Italian](../images/hero/current-it-spells.jpg){ .img-shot loading=lazy }
 
-## Spells and Powers { #spells }
+### Spell slots and casting { #spell-slots }
 
-![Spells and Powers view with caster artwork and the level-three list](../images/hero/en-spells.webp){ .img-shot loading=lazy }
+Tap **Use** to spend a slot at the suggested level. Open the selector to choose a higher available slot. **Undo** appears briefly and restores the spent slot. Slot groups follow the character’s sources of magic. Use the slot counters to correct the remaining totals and **Extra Spell Slots** to configure separate reserves.
 
-Tap a level on the caster illustration to open its spell list. Tap elsewhere in the scene to close the list. The numbered control changes the magical trail animation and remembers your choice.
+### Casting from an item { #casting-from-an-item }
 
-- **Prepared** shows spells ready to cast. **All** includes the other spells associated with the character.
-- The summary shows your prepared spell count and the class limit. Cantrips have a separate count and limit per class. Once you reach it, remove a cantrip before adding another.
-- Open **At higher levels** when present to see changes to damage, targets, duration, or other effects. For cantrips, this text describes scaling with character level.
-- Expand the **Magic implement** card to read focus details. If it has charges, you can see the effect, recovery rule, and counter.
+Open the casting menu, select the source, and check cost and availability. Spending charges updates the same counter in [Equipment](equipment.md#magic), including reserves for individual effects. **Undo** restores the spent charges or uses. For example, the **Helm of Brilliance** tracks each gem type separately, while the **Chime of Opening** has uses that do not recharge.
 
-## Spell Slots and Casting { #spell-slots }
+### Conditions and concentration { #conditions }
 
-Tap **Use** to spend a slot at the spell’s base level. The arrow beside it shows available higher-level slots, including for spells that gain no additional effect. **Undo** briefly replaces the button and allows you to recover the slot within five seconds.
+Tap the name of the concentration spell to read its details. Tap **×** to end it. Casting another concentration spell replaces the active one. If you undo the casting immediately, the previous concentration can be restored.
 
-The list shows **Available slots** and provides manual adjustments. Slot pools follow the character’s sources of magic. Set up **Additional Slots** separately. A long rest restores slots according to the rules for their source.
+## Dice roller { #dice }
 
-### Casting from an Item
+Tap the **dice** icon in the sheet toolbar. Choose d4, d6, d8, d10, d12, or d20 and the number of dice, then roll. With a d20, **Advantage** and **Disadvantage** roll two dice and keep the higher or lower result. The summary shows the result and the individual rolls.
 
-The item menu shows the source, the available uses, and the cost. Casting updates the same counter you see in **Equipment**, including counters tied to a specific effect. If you have also prepared the spell yourself, you can choose a personal slot or the item. **Undo** also restores charges or uses spent through an item.
-
-Examples from the SRD catalog:
-
-- The **Candle of Invocation** and **Chime of Opening** have one and ten uses respectively, with no recharge.
-- The **Helm of Brilliance** has four separate pools. Each spell consumes its corresponding gem.
-- The **Wind Fan** tracks attempts since dawn and shows the risk of breaking on the next cast. Resolve the roll and any resulting breakage at the table.
-
-## Conditions and Concentration { #conditions }
-
-In **Conditions**, tap the name of the concentration spell to open its details. Tap **×** to end concentration. Casting another concentration spell replaces the previous one. Undoing the cast promptly can restore the previous concentration.
-
-You can also manage the character’s conditions from the **Conditions** card. Their effects during play are resolved at the table.
-
-## Local DnDino Connection
-
-The apps connect over the local network. The player selects the Mac in Hero, and the GM approves from the **Hero** panel in DnDino’s bottom bar. Live, chat and sheet transfer are available on iOS/iPadOS 17 or later.
-
-For pairing, sheet transfer, Live and chat, see the [player guide](dndino-sync.md) or the [GM guide](../sections/hero-sync.md).
-
-Hero notifications try to describe what happened:
-
-- damage taken
-- healing received
-- temporary HP updated
-- Heroic Inspiration gained or removed
-- conditions applied
-- sheet updated
-
-## Private Chat
-
-Open **Chat** in **Settings → DnDino Connection** after pairing. When a message arrives with the chat closed, the GM sees an unread badge in DnDino’s bottom bar. Each pairing has its own conversation.
+For a session run in DnDino, see [pairing, Live, and chat](dndino-sync.md).

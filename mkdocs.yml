@@ -62,6 +62,8 @@ plugins:
             - DnDino Hero:
                 - Panoramica: companion/overview.md
                 - Scheda personaggio: companion/character-sheet.md
+                - Scheda d’avventura e avatar: companion/avatar.md
+                - Equipaggiamento: companion/equipment.md
                 - Librerie riutilizzabili: companion/libraries.md
                 - Combattimento e tavolo: companion/table-play.md
                 - Collegamento con DnDino: companion/dndino-sync.md
@@ -97,6 +99,8 @@ plugins:
             - DnDino Hero:
                 - Overview: companion/overview.md
                 - Character Sheet: companion/character-sheet.md
+                - Adventure Sheet and Avatar: companion/avatar.md
+                - Equipment: companion/equipment.md
                 - Reusable Libraries: companion/libraries.md
                 - Combat and Table Play: companion/table-play.md
                 - Connecting to DnDino: companion/dndino-sync.md
@@ -131,6 +135,8 @@ plugins:
             - DnDino Hero:
                 - Vue d'ensemble: companion/overview.md
                 - Fiche personnage: companion/character-sheet.md
+                - Fiche d’aventure et avatar: companion/avatar.md
+                - Équipement: companion/equipment.md
                 - Bibliotheques reutilisables: companion/libraries.md
                 - Combat et table: companion/table-play.md
                 - Connexion à DnDino: companion/dndino-sync.md
@@ -165,6 +171,8 @@ plugins:
             - DnDino Hero:
                 - Ubersicht: companion/overview.md
                 - Charakterbogen: companion/character-sheet.md
+                - Abenteuerbogen und Avatar: companion/avatar.md
+                - Ausrüstung: companion/equipment.md
                 - Wiederverwendbare Bibliotheken: companion/libraries.md
                 - Kampf und Spieltisch: companion/table-play.md
                 - Mit DnDino verbinden: companion/dndino-sync.md
@@ -199,6 +207,8 @@ plugins:
             - DnDino Hero:
                 - Panoramica: companion/overview.md
                 - Hoja de personaje: companion/character-sheet.md
+                - Ficha de aventura y avatar: companion/avatar.md
+                - Equipo: companion/equipment.md
                 - Bibliotecas reutilizables: companion/libraries.md
                 - Combate y mesa: companion/table-play.md
                 - Conectarse a DnDino: companion/dndino-sync.md
@@ -235,6 +245,8 @@ plugins:
             - DnDino Hero:
                 - Visao geral: companion/overview.md
                 - Ficha de personagem: companion/character-sheet.md
+                - Ficha de aventura e avatar: companion/avatar.md
+                - Equipamento: companion/equipment.md
                 - Bibliotecas reutilizaveis: companion/libraries.md
                 - Combate e mesa: companion/table-play.md
                 - Ligar ao DnDino: companion/dndino-sync.md
@@ -271,6 +283,8 @@ plugins:
             - DnDino Hero:
                 - Visao geral: companion/overview.md
                 - Ficha de personagem: companion/character-sheet.md
+                - Ficha de aventura e avatar: companion/avatar.md
+                - Equipamento: companion/equipment.md
                 - Bibliotecas reutilizaveis: companion/libraries.md
                 - Combate e mesa: companion/table-play.md
                 - Conectar ao DnDino: companion/dndino-sync.md
@@ -322,6 +336,8 @@ nav:
   - DnDino Hero:
       - Overview: companion/overview.md
       - Character Sheet: companion/character-sheet.md
+      - Adventure Sheet and Avatar: companion/avatar.md
+      - Equipment: companion/equipment.md
       - Reusable Libraries: companion/libraries.md
       - Combat and Table Play: companion/table-play.md
       - Connecting to DnDino: companion/dndino-sync.md

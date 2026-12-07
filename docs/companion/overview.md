@@ -1,93 +1,38 @@
-# DnDino Hero
+# DnDino Hero Guide
 
 ![DnDino Hero](../images/icons/dndino-hero-icon.png){ .img-logo }
 
-**DnDino Hero** is the player app for managing a character sheet on iPad and iPhone.
+DnDino Hero is a character sheet for iPhone and iPad. Use it on its own or connect to DnDino to send your sheet to the DM, share game state during a session, and chat privately.
 
-It is designed to work with DnDino at the table, but it can also be used as a standalone digital character sheet.
+![Adventure Sheet on iPad, showing the avatar, character summary, and Status tab](../images/hero/current-it-adventure-sheet.jpg){ .img-hero }
 
-## What It Does
+## Get started
 
-DnDino Hero lets you manage:
+1. Choose **Create Character** and follow the guided setup. You can resume a draft.
+2. Fill in identity, species, background, class, and abilities. If your character casts spells, check the per-class spell and cantrip counters.
+3. Open **Complete Sheet**. Tap the portrait or **Select Avatar** to set up the character artwork.
+4. Prepare attacks, spells, and equipment. Use the SRD 5.2.1 catalogs or add your own content.
 
-- character identity
-- species and background
-- class, subclass, and multiclass progression
-- ability scores, skills, and saving throws
-- hit points, hit dice, rests, and conditions
-- weapon attacks
-- spells and spell slots
-- feats
-- equipment
-- text notes and handwritten notes
-- local connection with DnDino
-- private chat with the DM
+## Find a guide
 
-The goal is not to replace the rulebook. The app gives you a flexible sheet where you can enter official content, custom content, and campaign material.
+| To do this | Open |
+| --- | --- |
+| Create a character, level up, and manage feats and notes | [Character Sheet](character-sheet.md) |
+| Customize the portrait, held gear, party, and scenery | [Adventure Sheet and Avatar](avatar.md) |
+| Apply damage and healing, cast spells, and roll dice | [Combat and Table Play](table-play.md) |
+| Manage worn gear, backpack, coins, and magic items | [Equipment](equipment.md) |
+| Create and reuse campaign content | [Libraries](libraries.md) |
+| Pair with the DM, send your sheet, or open chat | [Connecting to DnDino](dndino-sync.md) |
+| Export content and recover a backup | [Import, Export, and Backup](import-backup.md) |
 
-## Themes and Content { #sheet-philosophy }
+## Appearance and help { #sheet-philosophy }
 
-You can change the theme in Settings. The main sections have coordinated illustrations. The avatar you choose in **Identity** appears in equipment, attacks, and the spellcasting scene.
+In **Settings → Appearance → Complete sheet display**, choose **Adventure Sheet**, **Standard Sheet**, or **Compact Sheet**. Appearance also contains the theme selector and, when available, hit point card and panel opacity controls. Set a character-specific theme from **Identity**. On iPhone, some controls stack vertically.
 
-The catalog includes **SRD 5.2.1** content. You can use it alongside your own content, import it, and reuse it across characters.
+Tap **?** in the sheet or section toolbar to reopen the in-app help. Open **Settings → Support → Open online guide** to reach this guide in the app’s language.
 
-Reusable data is separated from the individual character:
+![Appearance settings showing the theme and panel opacity controls, in Italian](../images/hero/current-it-appearance.jpg){ .img-shot loading=lazy }
 
-- a **class** can be assigned to multiple characters
-- a **species** can be reused without re-entering every trait
-- a **background** can be selected by multiple sheets
-- spells, feats, and rules can be imported and associated when needed
+## Trial and purchase
 
-## Complete and Compact Sheet
-
-DnDino Hero has two main sheet modes:
-
-- **Complete Sheet**, richer and more detailed
-- **Compact Sheet**, denser and designed to keep many values visible in limited space
-
-You can choose the preferred mode from settings.
-
-!!! tip
-    The compact sheet is especially useful during play, when you want quick access to hit points, armor class, initiative, saving throws, attacks, spells, and resources.
-
-See how to [create and customize a character](character-sheet.md) and [use attacks, spells, and counters at the table](table-play.md).
-
-## DnDino Connection
-
-The connection with DnDino is local and intended for table play on the same network or nearby devices.
-
-Hero can find an active DnDino session, connect to the DM's adventure, and send the active character. If a connection has already been made before, the sheet hero area shows a quick reconnect entry with the last DM and adventure.
-
-The connection can synchronize:
-
-- current, maximum, and temporary hit points
-- armor class
-- conditions
-- spent hit dice
-- Heroic Inspiration
-- main character data sent to DnDino
-
-When DnDino is in combat, updates apply to the linked participant. Hero can attempt to reconnect when it returns to the foreground. With the new update of both apps, Hero supplies the initial sheet; the DM resolves any differences before live starts. Supported progressions and slots are included too.
-
-See the [step-by-step connection guide](dndino-sync.md), also available in the guide sidebar. In the app, open **Settings → Support → Open online guide**.
-
-## Private DM Chat
-
-When the character is connected to DnDino and live is active, the **Private Message to DM** section becomes available.
-
-The chat is text-only, separated by character and device, and uses a bubble-style layout. In DnDino, the DM can open the chat from the connection panel, from the adventure character card, or from combat quick actions.
-
-## Getting Started
-
-Recommended flow:
-
-1. create your character
-2. fill in identity, species, and background
-3. choose or create the class
-4. complete ability scores, hit points, armor class, and initiative
-5. add attacks, spells, feats, and equipment
-6. enable iCloud backup if you want data protection
-7. if you play with DnDino, connect the character to the DM's adventure
-
-!!! note
-    Content remains local to the device, except for iCloud backup features when enabled in settings.
+The free trial lasts 10 days from activation and includes the Amber theme, the standard hit point card, and one character at a time. After the trial, you can still view saved sheets and roll dice. Editing, details, libraries, export, and Live require a one-time unlock. If you already purchased Hero, use **Settings → DnDino Hero License → Restore Purchases** with the same Apple Account.

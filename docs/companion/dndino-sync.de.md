@@ -21,6 +21,8 @@ Mit DnDino Hero auf iPhone oder iPad sendest du deinen Bogen an die Spielleitung
 
 Der in Hero eingetragene **Spielername** wird beim Verbindungsaufbau gesendet und kann die gekoppelte Figur in DnDino auch ohne Live aktualisieren. Ein leeres Feld lässt den auf dem Mac gespeicherten Namen unverändert.
 
+Du kannst den Chat auch über die Seitenleiste öffnen. Tippe auf den Hinweis zu einer neuen Nachricht, um zum Gespräch zu wechseln.
+
 ## Wenn die Verbindung abbricht
 
 Beim Zurückkehren kann sich Hero ohne erneute Freigabe verbinden, solange der Zugriff nicht widerrufen wurde. Erlaubte Live-Synchronisierung läuft weiter, ausstehende Updates werden ohne Duplikate übertragen. Der vollständige Bogen wird dabei nicht erneut gesendet. Wurde derselbe Wert auf beiden Seiten offline geändert, kann eine veraltete Änderung abgelehnt werden; Hero übernimmt dann den von der Spielleitung akzeptierten Wert.

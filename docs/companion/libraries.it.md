@@ -134,3 +134,9 @@ Sono previste importazione ed esportazione per:
 - incantesimi
 - talenti
 - regole
+
+## Cataloghi di equipaggiamento { #gear-catalogs }
+
+Apri **Librerie** per consultare i cataloghi di armi, armature, strumenti, oggetti ed equipaggiamento d’avventura disponibili. Quando crei o modifichi una voce magica, scegli la base fissa oppure le basi compatibili, imposta eventuali varianti di rarità e definisci i requisiti di sintonia. Per un effetto con cariche, indica consumo e recupero. Se un focus funziona anche come arma, attiva la voce corrispondente e completane i dati d’attacco.
+
+Dove disponibile, **Ripristina versione ufficiale** recupera la definizione SRD di una voce personalizzata. Per assegnare la voce al personaggio e gestirne gli usi, apri [Equipaggiamento](equipment.md).

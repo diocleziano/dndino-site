@@ -21,6 +21,8 @@ Utilize o DnDino Hero no iPhone ou iPad para enviar a ficha ao mestre e partilha
 
 Se definiste o **nome de jogador** no Hero, este é enviado ao ligar e pode atualizar o PJ associado no DnDino mesmo sem sincronização. Deixa o campo vazio para manter o nome guardado no Mac.
 
+Também podes abrir a conversa com o Mestre na barra lateral ou tocar no aviso de uma nova mensagem.
+
 ## Se a ligação cair
 
 Ao regressar à app, o Hero pode voltar a ligar sem nova aprovação, desde que o acesso não tenha sido revogado. Se estava autorizada, a sincronização em direto é retomada e os envios pendentes são entregues sem duplicações. Ao voltar a ligar, a ficha completa não é reenviada. Se os dois lados alterarem o mesmo valor offline, a alteração desatualizada pode ser recusada; o Hero adota o valor aceite pelo mestre.

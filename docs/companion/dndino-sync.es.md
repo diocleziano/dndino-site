@@ -21,6 +21,8 @@ Usa DnDino Hero en iPhone o iPad para enviar tu ficha al DM y compartir valores 
 
 Si has indicado un **nombre de jugador** en Hero, se envía al conectarte y puede actualizar el PJ vinculado en DnDino incluso sin sincronización. Deja el campo vacío para conservar el nombre guardado en el Mac.
 
+También puedes abrir el chat con el DM desde la barra lateral o tocar el aviso de un mensaje nuevo para abrir la conversación.
+
 ## Si se interrumpe la conexión
 
 Al volver a la app, Hero puede reconectarse sin nueva autorización mientras no se revoque el acceso. Si estaba autorizada, la sincronización se reanuda y recupera los envíos pendientes sin duplicados. Al reconectar no se reenvía la ficha completa. Si ambos cambiáis el mismo valor sin conexión, el cambio desactualizado puede rechazarse y Hero adopta el valor aceptado por el DJ.

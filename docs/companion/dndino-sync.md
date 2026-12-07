@@ -23,6 +23,8 @@ The DM's instructions are in the [DnDino guide](../sections/hero-sync.md).
 
 Hero sends your **Player name** on connection if you have set one. It can update the paired character in DnDino even without Live. Leave the field blank to keep the name already saved on the Mac.
 
+You can also open **DM Chat** from the sidebar or tap the new-message banner to open the conversation.
+
 ## If the connection drops
 
 When you return to the app, Hero can reconnect without a new approval unless access was revoked. If Live was authorized, it resumes and queued updates are delivered without duplicates. A normal reconnection does not send the full sheet again. If both sides changed the same value offline, an outdated change may be rejected and Hero will match the value accepted by the GM.

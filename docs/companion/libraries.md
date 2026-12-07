@@ -134,3 +134,9 @@ Import and export are available for:
 - spells
 - feats
 - rules
+
+## Equipment catalogs { #gear-catalogs }
+
+Use the library to browse the available weapons, armor, tools, items, and adventuring gear. For magic equipment, set a fixed base or compatible bases, rarity variants if applicable, and attunement requirements. For an effect with charges, set its cost and recovery rule. If a focus can also be used as a weapon, enable that option and provide its attack details.
+
+Where available, **Restore Official Version** restores the SRD definition of a customized entry. To assign a catalog item to a character and use its charges, open [Equipment](equipment.md).
